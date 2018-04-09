@@ -4,4 +4,4 @@
  4. add serial number M83x19368 
  5. get eclipse from https://www.eclipse.org/downloads/download.php?file=/oomph/epp/oxygen/R2/eclipse-inst-win64.exe
  6. add jdk to eclipse http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html 64 bit
- 7. 
+ 7. http://first.wpi.edu/FRC/roborio/release/eclipse/ this wprlb do it
