@@ -6,3 +6,5 @@
 6. Add jdk to eclipse http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html 64 bit
 7. http://first.wpi.edu/FRC/roborio/release/eclipse/ this wprlb do it
 8. Add phoenix lifeboat from http://www.ctr-electronics.com/control-system/hro.html#product_tabs_technical_resources
+9. Install EGit in Eclipse
+10. Use EGit to clone this Git repository to the Eclipse workspace: File -> Import -> Git -> Projects from Git -> Clone URL
