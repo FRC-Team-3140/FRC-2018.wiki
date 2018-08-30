@@ -1,4 +1,4 @@
-1. Download and reinstall java from https://java.com/en/ if executing "java -version" in cmd does not show the version 1.8.*
+1. Download and reinstall java from https://java.com/en/ if JDK version 1.8.* is not installed
 2. Download and install Git for Windows from https://git-scm.com/download/win
 3. FRC 2018 Update Suite for driver station http://www.ni.com/download/first-robotics-software-2017/7183/en/
 4. Add serial number M83x19368 
