@@ -1,4 +1,5 @@
 ## General Format
+```text
 [Type] Summarize changes in around 50 characters or less
 
 More detailed explanatory text, if necessary. Wrap it to about 72
@@ -26,11 +27,12 @@ like this:
 
 Resolves: #123
 See also: #456, #789
+```
 ## Types of Commits
-Feature
-Bug Fix
-Documentation
-Style
-Refactor
-Test
+Feature  
+Bug Fix  
+Documentation  
+Style  
+Refactor  
+Test  
 ...
