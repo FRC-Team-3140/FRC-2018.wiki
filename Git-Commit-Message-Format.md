@@ -30,8 +30,8 @@ See also: #456, #789
 ```
 ## Types of Commits
 Feature  
-Documentation  
-Bug Fix  
+Documentation (Doc)  
+Bug Fix (Fix)  
 Refactor  
 Style  
 Test  
