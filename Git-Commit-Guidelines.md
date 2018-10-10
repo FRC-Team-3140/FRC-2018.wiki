@@ -25,9 +25,6 @@ Work in Progress (WIP)
 ...
 
 ## Commit Message
-### Details and Explanation:
-How to Write a Git Commit Message: https://chris.beams.io/posts/git-commit/
-
 ### Guidelines
 1. Separate subject from body with a blank line
 2. Limit the subject line to 50 characters
@@ -67,3 +64,5 @@ like this:
 Resolves: #123
 See also: #456, #789
 ```
+### Details and Explanation:
+How to Write a Git Commit Message: https://chris.beams.io/posts/git-commit/
