@@ -3,7 +3,7 @@
 * Commit each fix or task as a separate change
 * Only commit when a block of work is complete
 * Joint commit for layout file, code behind file, and additional resources
-* Only use Work In Progress commits in a feature branch and merge back after squashing them
+* Only use Work In Progress commits in a private branch and merge back after squashing them
 
 ### Benefits
 * Easy to roll back without affecting other changes
