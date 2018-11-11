@@ -13,7 +13,7 @@
 ### Details and Explanation:
 Developer Tip: Keep Your Commits “Atomic”: https://www.freshconsulting.com/atomic-commits/
 
-## Types of Commits
+## Typical Commit Types
 Feature  
 Documentation (Doc)  
 Bug Fix (Fix)  
@@ -21,7 +21,7 @@ Refactor
 Style  
 Test  
 Chore  
-Work in Progress (WIP)
+Work in Progress (WIP)  
 ...
 
 ## Commit Message
